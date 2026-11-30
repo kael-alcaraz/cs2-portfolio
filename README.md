@@ -28,3 +28,4 @@
 > - [student_performance_calc.py](q2/student_performance_calculator.py)
 > - [-> Google Classroom Programming Exercises 1](q2/programming-challenges)
 > - [-> Google CIassroom Programming Excercises 2](q2/programming-excercises2)
+> - [-> Google CIassroom Programming Excercises 3](q2/programming-excercises3)
